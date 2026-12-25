@@ -1,0 +1,55 @@
+{
+  "id": "ebon-knight",
+  "title": "Рыцарь смерти · Чёрный Клинок",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Чёрный Клинок"
+    }
+  ],
+  "description": "<p>Самостоятельный класс для D&D 2024. Развитие с 1-го по 20-й уровень, руны Крови, Льда и Нечестивости, заклинания и духи нежити. Выберите руну на 3-м уровне.</p><p>Только сборники для dnd5e. Используйте стандартный лист персонажа.</p>",
+  "compatibility": {
+    "minimum": "14.365",
+    "verified": "14.369",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3.3",
+          "verified": "6.0.6"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "knight",
+      "label": "Рыцарь смерти · Чёрный Клинок",
+      "type": "Item",
+      "path": "packs/knight",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spirits",
+      "label": "Чёрный Клинок · Духи нежити",
+      "type": "Actor",
+      "path": "packs/spirits",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/Geraclown/ebon-knight",
+  "manifest": "https://raw.githubusercontent.com/Geraclown/ebon-knight/main/module.json",
+  "download": "https://raw.githubusercontent.com/Geraclown/ebon-knight/main/ebon-knight-1.0.0.zip"
+}
